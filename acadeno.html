@@ -1,0 +1,1268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nexcent Home</title>
+
+<style>
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial,sans-serif;
+}
+
+body{
+  background:#f5f7fa;
+  color:#222;
+}
+
+a{
+  text-decoration:none;
+}
+
+.container{
+  width:90%;
+  max-width:1200px;
+  margin:auto;
+}
+
+/* NAVBAR */
+
+nav{
+  background:white;
+  border-bottom:1px solid #ddd;
+  padding:20px 0;
+}
+
+.navbar{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.logo{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  font-size:24px;
+  font-weight:bold;
+  color:#000000;
+}
+
+.logo img{
+  height:45px;
+}
+
+.nav-links{
+  display:flex;
+  gap:30px;
+}
+
+.nav-links a{
+  color:#111;
+}
+
+.register-btn{
+  background:#28c76f;
+  color:white;
+  padding:12px 20px;
+  border-radius:6px;
+}
+
+/* HERO */
+
+.hero{
+  padding:80px 0;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:50px;
+}
+
+.hero-text{
+  width:50%;
+}
+
+.hero-text h1{
+  font-size:55px;
+  line-height:1.2;
+  margin-bottom:20px;
+}
+
+.hero-text span{
+  color:#28c76f;
+}
+
+.hero-text p{
+  color:#666;
+  margin-bottom:25px;
+  line-height:1.7;
+}
+
+.btn{
+  background:#28c76f;
+  color:white;
+  padding:12px 24px;
+  border-radius:6px;
+  display:inline-block;
+}
+
+.hero-image{
+  width:45%;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.hero-image img{
+  width:100%;
+  max-width:150px;
+  object-fit:contain;
+}
+
+/* CLIENTS */
+
+.clients{
+  background:white;
+  padding:80px 0;
+  text-align:center;
+}
+
+.clients h2{
+  margin-bottom:10px;
+}
+
+.clients p{
+  color:#666;
+  margin-bottom:40px;
+}
+
+.client-logos{
+  display:flex;
+  justify-content:center;
+  flex-wrap:wrap;
+  gap:40px;
+}
+
+.logo-box{
+  width:120px;
+  height:60px;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.logo-box img{
+  width:100%;
+  height:100%;
+  object-fit:contain;
+}
+
+/* COMMUNITY */
+
+.community{
+  padding:90px 0;
+  text-align:center;
+}
+
+.community h2{
+  margin-bottom:15px;
+}
+
+.community p{
+  color:#666;
+}
+
+.card-container{
+  margin-top:50px;
+  display:flex;
+  justify-content:center;
+  gap:30px;
+  flex-wrap:wrap;
+}
+
+.card{
+  background:white;
+  width:300px;
+  padding:40px 25px;
+  border-radius:12px;
+  box-shadow:0 3px 12px rgba(0,0,0,0.08);
+}
+
+.card-icon{
+  width:80px;
+  height:80px;
+  margin:auto;
+  margin-bottom:20px;
+  border-radius:12px;
+  overflow:hidden;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background:#dff5e8;
+}
+
+.card-icon img{
+  width:100%;
+  height:100%;
+  object-fit:contain;
+}
+
+.card h3{
+  margin-bottom:15px;
+}
+
+.card p{
+  color:#666;
+  line-height:1.7;
+}
+
+/* FEATURE */
+
+.feature{
+  padding:90px 0;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:50px;
+}
+
+.feature-image{
+  width:45%;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.feature-image img{
+  width:100%;
+  max-width:250px;
+  height:auto;
+  object-fit:contain;
+}
+
+.feature-text{
+  width:50%;
+}
+
+.feature-text h2{
+  margin-bottom:20px;
+  line-height:1.4;
+}
+
+.feature-text p{
+  color:#666;
+  line-height:1.8;
+  margin-bottom:25px;
+}
+
+/* STATS */
+
+.stats{
+  background:white;
+  padding:80px 0;
+}
+
+.stats-container{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:50px;
+}
+
+.stats-text h2{
+  font-size:40px;
+  margin-bottom:15px;
+}
+
+.stats-text span{
+  color:#28c76f;
+}
+
+.stats-text p{
+  color:#666;
+}
+
+.stats-grid{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:30px;
+}
+
+.stat-box h3{
+  font-size:28px;
+  margin-bottom:8px;
+}
+
+.stat-box p{
+  color:#666;
+}
+
+/* TESTIMONIAL */
+
+.testimonial-section{
+  padding:90px 0;
+}
+
+.testimonial-container{
+  width:90%;
+  max-width:1200px;
+  margin:auto;
+  display:flex;
+  align-items:center;
+  gap:50px;
+  flex-wrap:wrap;
+}
+
+.testimonial-image{
+  width:280px;
+  height:320px;
+  overflow:hidden;
+  border-radius:12px;
+}
+
+.testimonial-image img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+}
+
+.testimonial-content{
+  flex:1;
+}
+
+.testimonial-content p{
+  color:#666;
+  line-height:1.8;
+  margin-bottom:20px;
+}
+
+.testimonial-content h3{
+  color:#28c76f;
+  margin-bottom:8px;
+}
+
+.testimonial-content span{
+  color:#666;
+}
+
+.testimonial-logos{
+  margin-top:25px;
+  display:flex;
+  align-items:center;
+  gap:15px;
+  flex-wrap:wrap;
+}
+
+.small-logo{
+  width:45px;
+  height:45px;
+  overflow:hidden;
+  border-radius:8px;
+  background:white;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.small-logo img{
+  width:100%;
+  height:100%;
+  object-fit:contain;
+}
+
+.testimonial-logos a{
+  color:#28c76f;
+  font-weight:bold;
+}
+
+/* BLOG */
+
+.blog-section{
+  padding:90px 0;
+  text-align:center;
+}
+
+.blog-section h1{
+  font-size:48px;
+  margin-bottom:20px;
+}
+
+.blog-text{
+  color:#666;
+  max-width:700px;
+  margin:auto;
+  line-height:1.8;
+}
+
+.blog-container{
+  width:90%;
+  max-width:1200px;
+  margin:60px auto 0;
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+  gap:30px;
+}
+
+.blog-card{
+  background:white;
+  border-radius:12px;
+  overflow:hidden;
+  box-shadow:0 3px 12px rgba(0,0,0,0.08);
+}
+
+.blog-image{
+  height:220px;
+  overflow:hidden;
+}
+
+.blog-image img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+}
+
+.blog-content{
+  padding:25px;
+}
+
+.blog-content h3{
+  line-height:1.6;
+}
+
+/* DEMO */
+
+.demo-section{
+  padding:90px 20px;
+  text-align:center;
+}
+
+.demo-section h1{
+  font-size:55px;
+  margin-bottom:35px;
+}
+
+.demo-btn{
+  background:#28c76f;
+  color:white;
+  padding:14px 30px;
+  border-radius:6px;
+  display:inline-block;
+}
+
+/* FOOTER */
+
+footer{
+  background:#111827;
+  color:white;
+  padding:70px 20px;
+}
+
+.footer-container{
+  width:90%;
+  max-width:1200px;
+  margin:auto;
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:40px;
+}
+
+.footer-logo{
+  color:#3aac2e;
+  margin-bottom:20px;
+}
+
+.footer-box p{
+  color:#ccc;
+  line-height:1.8;
+}
+
+.footer-box h3{
+  margin-bottom:20px;
+}
+
+.footer-box a{
+  display:block;
+  color:#ccc;
+  margin-bottom:12px;
+}
+
+.footer-box input{
+  width:100%;
+  padding:14px;
+  border:none;
+  border-radius:6px;
+  background:#374151;
+  color:white;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:900px){
+
+  .hero,
+  .feature,
+  .stats-container,
+  .testimonial-container{
+    flex-direction:column;
+    text-align:center;
+  }
+
+  .hero-text,
+  .hero-image,
+  .feature-image,
+  .feature-text{
+    width:100%;
+  }
+
+  .hero-text h1{
+    font-size:40px;
+  }
+
+  .nav-links{
+    display:none;
+  }
+
+  .stats-grid{
+    margin-top:40px;
+  }
+
+  .demo-section h1{
+    font-size:40px;
+  }
+
+}
+ .community{
+      padding:80px 0;
+      text-align:center;
+    }
+
+    .community h2{
+      margin-bottom:15px;
+    }
+
+    .card-container{
+      display:flex;
+      gap:30px;
+      justify-content:center;
+      margin-top:50px;
+      flex-wrap:wrap;
+    }
+
+    .card{
+      background:white;
+      width:300px;
+      padding:40px 25px;
+      border-radius:10px;
+      box-shadow:0 2px 10px rgba(0,0,0,0.1);
+    }
+
+    .card-icon{
+      width:80px;
+      height:80px;
+      background:#dff5e8;
+      margin:auto;
+      border-radius:10px;
+      margin-bottom:20px;
+    }
+
+    .card h3{
+      margin-bottom:15px;
+    }
+
+    .card p{
+      color:#666;
+      line-height:1.6;
+    }
+
+    /* Feature Section */
+
+    .feature{
+      padding:80px 0;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      gap:50px;
+    }
+
+    .feature-image{
+      width:40%;
+      height:300px;
+      background:#ddd;
+      border-radius:10px;
+    }
+
+    .feature-text{
+      width:50%;
+    }
+
+    .feature-text h2{
+      margin-bottom:20px;
+    }
+
+    .feature-text p{
+      color:#666;
+      line-height:1.8;
+      margin-bottom:25px;
+    }
+
+    /* Stats Section */
+
+     .stats{
+      background:white;
+      padding:70px 0;
+    }
+
+    .stats-container{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      flex-wrap:wrap;
+    }
+
+    .stats-text h2{
+      font-size:40px;
+      margin-bottom:15px;
+    }
+
+    .stats-text span{
+      color:#28c76f;
+    }
+
+    .stats-grid{
+      display:grid;
+      grid-template-columns:repeat(2, 1fr);
+      gap:30px;
+    }
+
+    .stat-box h3{
+      font-size:28px;
+    }
+
+    .stat-box p{
+      color:#666;
+    }
+
+    .stat-box h3{
+      font-size:28px;
+    }
+
+    /* Footer */
+
+    footer{
+      background:#111827;
+      color:white;
+      text-align:center;
+      padding:30px 0;
+      margin-top:50px;
+    }
+
+    /* Responsive */
+
+    @media(max-width:900px){
+
+      .hero,
+      .feature,
+      .stats-container{
+        flex-direction:column;
+        text-align:center;
+      }
+
+      .hero-text,
+      .hero-image,
+      .feature-image,
+      .feature-text{
+        width:100%;
+      }
+
+      .hero-text h1{
+        font-size:40px;
+      }
+
+      .nav-links{
+        display:none;
+      }
+
+      .stats-grid{
+        margin-top:40px;
+      }
+    }
+  .testimonial-section{
+  background:#f5f7fa;
+  padding:80px 0;
+}
+
+.testimonial-container{
+  width:90%;
+  max-width:1200px;
+  margin:auto;
+  display:flex;
+  gap:50px;
+  align-items:center;
+  flex-wrap:wrap;
+}
+
+.testimonial-image{
+  width:280px;
+  height:320px;
+  background:#0f172a;
+  border-radius:10px;
+}
+
+.testimonial-content{
+  flex:1;
+}
+
+.testimonial-content p{
+  color:#666;
+  line-height:1.8;
+  margin-bottom:20px;
+}
+
+.testimonial-content h3{
+  color:#28c76f;
+  margin-bottom:8px;
+}
+
+.testimonial-content span{
+  color:#666;
+}
+
+.testimonial-logos{
+  margin-top:25px;
+  display:flex;
+  align-items:center;
+  gap:15px;
+  flex-wrap:wrap;
+}
+
+.small-logo{
+  width:45px;
+  height:45px;
+  background:#ddd;
+  border-radius:8px;
+}
+
+.testimonial-logos a{
+  text-decoration:none;
+  color:#28c76f;
+  font-weight:bold;
+}
+
+/* BLOG SECTION */
+
+.blog-section{
+  padding:90px 20px;
+  text-align:center;
+}
+
+.blog-section h1{
+  font-size:48px;
+  margin-bottom:20px;
+}
+
+.blog-text{
+  color:#666;
+  max-width:700px;
+  margin:auto;
+  line-height:1.8;
+}
+
+.blog-container{
+  width:90%;
+  max-width:1200px;
+  margin:60px auto 0;
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+  gap:30px;
+}
+
+.blog-card{
+  background:white;
+  border-radius:12px;
+  overflow:hidden;
+  box-shadow:0 3px 12px rgba(0,0,0,0.08);
+}
+
+.blog-image{
+  height:220px;
+  background:#ddd;
+}
+
+.blog-content{
+  padding:25px;
+}
+
+.blog-content h3{
+  line-height:1.6;
+}
+
+/* DEMO SECTION */
+
+.demo-section{
+  background:#f5f7fa;
+  text-align:center;
+  padding:90px 20px;
+}
+
+.demo-section h1{
+  font-size:55px;
+  margin-bottom:35px;
+}
+
+.demo-btn{
+  display:inline-block;
+  background:#28c76f;
+  color:white;
+  text-decoration:none;
+  padding:14px 30px;
+  border-radius:6px;
+}
+
+/* FOOTER */
+
+footer{
+  background:#111827;
+  color:white;
+  padding:70px 20px;
+}
+
+.footer-container{
+  width:90%;
+  max-width:1200px;
+  margin:auto;
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:40px;
+}
+
+.footer-logo{
+  color:#28c76f;
+  margin-bottom:20px;
+}
+
+.footer-box p{
+  color:#ccc;
+  line-height:1.8;
+}
+
+.footer-box h3{
+  margin-bottom:20px;
+}
+
+.footer-box a{
+  display:block;
+  color:#ccc;
+  text-decoration:none;
+  margin-bottom:12px;
+}
+
+.footer-box input{
+  width:100%;
+  padding:14px;
+  border:none;
+  border-radius:6px;
+  background:#374151;
+  color:white;
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav>
+
+  <div class="container navbar">
+
+    <div class="logo">
+      <img src="https://react-dom-project-alpha.vercel.app/images/logo.svg">
+      Nexcent
+    </div>
+
+    <div class="nav-links">
+      <a href="acadeno.html">Home</a>
+      <a href="feature.html">Features</a>
+      <a href="community.html">Community</a>
+      <a href="blog.html">Blog</a>
+      <a href="pricing.html">Pricing</a>
+    </div>
+
+    <a href="#" class="register-btn">Register Now</a>
+
+  </div>
+
+</nav>
+
+<!-- HERO -->
+
+<section class="hero container">
+
+  <div class="hero-text">
+
+    <h1>
+      Lessons and insights <br>
+      <span>from 8 years</span>
+    </h1>
+
+    <p>
+      Where to grow your business as a photographer:
+      site or social media?
+    </p>
+
+    <a href="#" class="btn">Register</a>
+
+  </div>
+
+  <div class="hero-image">
+    <img src="https://react-dom-project-alpha.vercel.app/images/Home.jpg">
+  </div>
+
+</section>
+
+<!-- CLIENTS -->
+
+<section class="clients">
+
+  <div class="container">
+
+    <h2>Our Clients</h2>
+
+    <p>We have been working with some Fortune 500+ clients</p>
+
+    <div class="client-logos">
+
+      <div class="logo-box">
+        <img src="https://react-dom-project-alpha.vercel.app/images/client1.png">
+      </div>
+
+      <div class="logo-box">
+        <img src="https://react-dom-project-alpha.vercel.app/images/client2.png">
+      </div>
+
+      <div class="logo-box">
+        <img src="https://react-dom-project-alpha.vercel.app/images/client3.png">
+      </div>
+
+      <div class="logo-box">
+        <img src="https://react-dom-project-alpha.vercel.app/images/client4.png">
+      </div>
+
+      <div class="logo-box">
+        <img src="https://react-dom-project-alpha.vercel.app/images/client5.png">
+      </div>
+
+      <div class="logo-box">
+        <img src="https://react-dom-project-alpha.vercel.app/images/client6.png">
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+<section class="community container">
+
+    <h2>
+      Manage your entire community in a single system
+    </h2>
+
+    <p>Who is Nexcent suitable for?</p>
+
+    <div class="card-container">
+
+      <div class="card">
+        <div class="card-icon"><img src="https://react-dom-project-alpha.vercel.app/images/manage1.svg"></div>
+        <h3>Membership Organisations</h3>
+        <p>
+          Our membership management software provides
+          full automation of memberships renewals and payments.
+        </p>
+      </div>
+
+      <div class="card">
+        <div class="card-icon"><img src="https://react-dom-project-alpha.vercel.app/images/manage2.svg"></div>
+        <h3>Membership Organisations</h3>
+        <p>
+          Our membership management software provides
+          full automation of memberships renewals and payments.
+        </p>
+      </div>
+
+      <div class="card">
+        <div class="card-icon"><img src="https://react-dom-project-alpha.vercel.app/images/manage3.svg"></div>
+        <h3>Membership Organisations</h3>
+        <p>
+          Our membership management software provides
+          full automation of memberships renewals and payments.
+        </p>
+      </div>
+
+    </div>
+
+  </section>
+   <section class="feature container">
+
+    <div class="feature-image"><img src="https://react-dom-project-alpha.vercel.app/images/spending.png" alt="Spending"></div>
+
+    <div class="feature-text">
+
+      <h2>
+        The unseen of spending three years at Pixelgrade
+      </h2>
+
+      <p>
+       Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed sit amet justo ipsum. 
+       Sed accumsan quam vitae est varius fringilla. Pellentesque placerat vestibulum 
+       lorem sed porta. Nullam mattis tristique iaculis. Nullam pulvinar sit amet risus 
+       pretium auctor. Etiam quis massa pulvinar, aliquam quam vitae, tempus sem. Donec
+       elementum pulvinar odio.
+      </p>
+
+      <a href="#" class="btn">Learn More</a>
+
+    </div>
+  </section>
+  <section class="stats">
+
+    <div class="container stats-container">
+
+      <div class="stats-text">
+        <h2>
+          Helping a local <br>
+          <span>business reinvent itself</span>
+        </h2>
+
+        <p>
+          We reached here with our hard work and dedication
+        </p>
+      </div>
+
+      <div class="stats-grid">
+
+        <div class="stat-box">
+          <h3>2,245,341</h3>
+          <p>Members</p>
+        </div>
+
+        <div class="stat-box">
+          <h3>46,328</h3>
+          <p>Clubs</p>
+        </div>
+
+        <div class="stat-box">
+          <h3>828,867</h3>
+          <p>Event Bookings</p>
+        </div>
+
+        <div class="stat-box">
+          <h3>1,926,436</h3>
+          <p>Payments</p>
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+ <section class="feature container">
+
+    <div class="feature-image"><img src="https://react-dom-project-alpha.vercel.app/images/design.png" alt="Design"></div>
+
+    <div class="feature-text">
+
+      <h2>
+        How to design your site footer like we did
+      </h2>
+
+      <p>
+       Donec a eros justo. Fusce egestas tristique ultrices.
+        Nam tempor, augue nec tincidunt molestie, massa nunc varius arcu,
+         at scelerisque elit erat a magna. Donec quis erat at libero ultrices mollis.
+          In hac habitasse platea dictumst. Vivamus vehicula leo dui, at porta nisi 
+          facilisis finibus. In euismod augue vitae nisi ultricies, non aliquet urna 
+          tincidunt. Integer in nisi eget nulla commodo faucibus efficitur quis massa. 
+          Praesent felis est, finibus et nisi ac, hendrerit venenatis libero. 
+          Donec consectetur faucibus ipsum id gravida
+      </p>
+
+      <a href="#" class="btn">Learn More</a>
+
+    </div>
+
+  </section>
+  <!-- TESTIMONIAL SECTION -->
+
+<section class="testimonial-section">
+
+  <div class="testimonial-container">
+
+    <div class="testimonial-image"><img src="https://react-dom-project-alpha.vercel.app/images/customers.jpg" alt="Customer"></div>
+
+    <div class="testimonial-content">
+
+      <p>
+       Maecenas dignissim justo eget nulla rutrum molestie. Maecenas lobortis sem dui,
+       vel rutrum risus tincidunt ullamcorper. Proin eu enim metus. Vivamus sed libero 
+       ornare, tristique quam in, gravida enim. Nullam ut molestie arcu, at hendrerit 
+       elit. Morbi laoreet elit at ligula molestie, nec molestie mi blandit. Suspendisse 
+       cursus tellus sed augue ultrices, quis tristique nulla sodales. Suspendisse eget 
+       lorem eu turpis vestibulum pretium. Suspendisse potenti. Quisque malesuada enim 
+       sapien, vitae placerat ante feugiat eget. Quisque vulputate odio neque, eget
+       efficitur libero condimentum id. Curabitur id nibh id sem dignissim finibus ac 
+       sit amet magna.
+      </p>
+
+      <h3>Tim Smith</h3>
+
+      <span>British Dragon Boat Racing Association</span>
+
+      <div class="testimonial-logos">
+
+        <div class="small-logo"><img src="https://react-dom-project-alpha.vercel.app/images/client1.png"></div>
+        <div class="small-logo"><img src="https://react-dom-project-alpha.vercel.app/images/client2.png"></div>
+        <div class="small-logo"><img src="https://react-dom-project-alpha.vercel.app/images/client3.png"></div>
+        <div class="small-logo"><img src="https://react-dom-project-alpha.vercel.app/images/client4.png"></div>
+        <div class="small-logo"><img src="https://react-dom-project-alpha.vercel.app/images/client5.png"></div>
+        <div class="small-logo"><img src="https://react-dom-project-alpha.vercel.app/images/client6.png"></div>
+
+        <a href="#">Meet Customers →</a>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- BLOG SECTION -->
+
+<section class="blog-section">
+
+  <h1>Caring is the new marketing</h1>
+
+  <p class="blog-text">
+    The Nexcent blog is the best place to read about
+    the latest membership insights, trends and more.
+  </p>
+
+  <div class="blog-container">
+
+    <div class="blog-card">
+
+      <div class="blog-image"><img src="https://react-dom-project-alpha.vercel.app/images/marketing1.jpg" alt="Marketing"></div>
+
+      <div class="blog-content">
+        <h3>
+          Creating Streamlined Safeguarding
+          Processes with OneRen
+        </h3>
+      </div>
+
+    </div>
+
+    <div class="blog-card">
+
+      <div class="blog-image"><img src="https://react-dom-project-alpha.vercel.app/images/marketing2.jpg" alt="Marketing"></div>
+
+      <div class="blog-content">
+        <h3>
+          What are your safeguarding
+          responsibilities and how can you manage them?
+        </h3>
+      </div>
+
+    </div>
+
+    <div class="blog-card">
+
+      <div class="blog-image"><img src="https://react-dom-project-alpha.vercel.app/images/marketing3.png" alt="Marketing"></div>
+
+      <div class="blog-content">
+        <h3>
+          Revamping the Membership Model
+          with Triathlon Australia
+        </h3>
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- DEMO SECTION -->
+
+<section class="demo-section">
+
+  <h1>
+    Pellentesque suscipit <br>
+    fringilla libero eu.
+  </h1>
+
+  <a href="#" class="demo-btn">Get a Demo</a>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+  <div class="footer-container">
+
+    <div class="footer-box">
+
+      <h2 class="footer-logo"><img src="https://react-dom-project-alpha.vercel.app/images/logo.svg" width="100" height="100"><br>
+        <font color="white">Nexcent</font>
+      </h2>
+
+      <p>
+        Copyright © 2026 Landify UI Kit.<br>
+        All rights reserved
+      </p>
+
+    </div>
+
+    <div class="footer-box">
+
+      <h3>Company</h3>
+
+      <a href="#">About us</a>
+      <a href="#">Blog</a>
+      <a href="#">Contact us</a>
+      <a href="#">Pricing</a>
+      <a href="#">Testimonials</a>
+
+    </div>
+
+    <div class="footer-box">
+
+      <h3>Support</h3>
+
+      <a href="#">Help center</a>
+      <a href="#">Terms of service</a>
+      <a href="#">Legal</a>
+      <a href="#">Privacy policy</a>
+      <a href="#">Status</a>
+
+    </div>
+
+    <div class="footer-box">
+
+      <h3>Stay up to date</h3>
+
+      <input type="email" placeholder="Your email address">
+
+    </div>
+
+  </div>
+
+</footer>
+</body>
+</html>
